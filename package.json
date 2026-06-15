@@ -1,0 +1,16 @@
+{
+  "name": "bakery-fullstack",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Root launcher for the bakery backend (Express/Prisma) and frontend (Next.js)",
+  "scripts": {
+    "install:all": "npm install && npm --prefix backerbackend install && npm --prefix bakeryshopfrontend install",
+    "dev": "concurrently --names \"backend,frontend\" --prefix-colors \"cyan,magenta\" \"npm --prefix backerbackend run dev\" \"npm --prefix bakeryshopfrontend run dev\"",
+    "dev:backend": "npm --prefix backerbackend run dev",
+    "dev:frontend": "npm --prefix bakeryshopfrontend run dev",
+    "seed": "npm --prefix backerbackend run seed"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}
